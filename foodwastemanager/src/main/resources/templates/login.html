@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head><meta charset="UTF-8"/><title>Login</title></head>
+<body class="container">
+<h2>Login</h2>
+<form method="post" action="/login">
+    <div><label>Email: <input type="text" name="username"/></label></div>
+    <div><label>Password: <input type="password" name="password"/></label></div>
+    <button type="submit">Login</button>
+</form>
+</body>
+</html>

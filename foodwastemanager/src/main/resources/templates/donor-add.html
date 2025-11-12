@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"/><title>Add Donation</title></head>
+<body class="container">
+<h2>Add Donation</h2>
+<form th:action="@{/donor/add}" th:object="${donation}" method="post">
+    <div><label>Food name: <input type="text" th:field="*{foodName}"/></label></div>
+    <div><label>Quantity: <input type="text" th:field="*{quantity}"/></label></div>
+    <div><label>Address: <input type="text" th:field="*{address}"/></label></div>
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>

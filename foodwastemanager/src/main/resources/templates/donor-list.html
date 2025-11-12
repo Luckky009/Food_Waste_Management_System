@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"/><title>Donor Donations</title></head>
+<body class="container">
+<h2>Donations</h2>
+<table>
+    <tr><th>ID</th><th>Food</th><th>Qty</th><th>Status</th></tr>
+    <tr th:each="d : ${donations}">
+        <td th:text="${d.id}"></td>
+        <td th:text="${d.foodName}"></td>
+        <td th:text="${d.quantity}"></td>
+        <td th:text="${d.status}"></td>
+    </tr>
+</table>
+</body>
+</html>

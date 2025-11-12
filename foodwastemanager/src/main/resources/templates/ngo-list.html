@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"/><title>Available Donations</title></head>
+<body class="container">
+<h2>Available Donations</h2>
+<table>
+    <tr><th>ID</th><th>Food</th><th>Qty</th><th>Address</th><th>Action</th></tr>
+    <tr th:each="d : ${donations}">
+        <td th:text="${d.id}"></td>
+        <td th:text="${d.foodName}"></td>
+        <td th:text="${d.quantity}"></td>
+        <td th:text="${d.address}"></td>
+        <td>
+            <form th:action="@{/ngo/claim/{id}(id=${d.id})}" method="post">
+                <button type="submit">Claim</button>
+            </form>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
